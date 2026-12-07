@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Карапет — ассортимент</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0;background:#211b16;color:#f1e4d3;
+ font-family:Georgia,serif;
+}
+header{
+ text-align:center;padding:65px 15px;
+ background:linear-gradient(135deg,#795237,#34251b);
+ border-bottom:3px solid #a77a50;
+}
+h1{font-size:clamp(34px,7vw,60px);margin:0}
+header p{color:#e1c4a3;font-size:18px}
+main{max-width:1000px;margin:30px auto;padding:15px}
+.section{
+ background:#30251d;border:1px solid #654b35;
+ border-radius:16px;padding:24px;margin-bottom:22px;
+}
+h2{color:#d5a779;text-align:center;margin-top:0}
+.products{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:12px;
+}
+.product{
+ display:flex;justify-content:space-between;
+ align-items:center;gap:10px;
+ background:#3a2b20;border:1px solid #705238;
+ border-radius:10px;padding:15px;
+}
+.price{color:#edc18f;font-weight:bold;white-space:nowrap}
+.note{text-align:center;color:#cbb59c}
+.delivery{
+ background:#493523;border:1px solid #9a7047;
+ border-radius:12px;padding:20px;text-align:center;line-height:1.8
+}
+.contact{text-align:center;line-height:1.8}
+.phone{font-size:25px;color:#edc69c}
+.button{
+ display:inline-block;padding:13px 22px;margin:6px;
+ background:#91623e;color:white;text-decoration:none;
+ border-radius:9px
+}
+.button:hover{background:#b17d50}
+.address{font-size:19px;color:#edc69c}
+footer{text-align:center;padding:25px;color:#a9947f}
+@media(max-width:500px){
+ .section{padding:16px}
+ .product{padding:12px;font-size:14px}
+}
+.logo {
+    display: block;
+    width: min(420px, 90%);
+    height: auto;
+    margin: 0 auto 20px;
+    border-radius: 12px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <img src="logo.webp" alt="Шаурма и шашлык" class="logo">
+    <p>Домашний вкус. С душой.</p>
+    <p>Карапет</p>
+</header>
+
+<main>
+
+<section class="section">
+<h2>Ассортимент</h2>
+<p class="note">Свежая продукция и приготовление под заказ</p>
+</section>
+
+<section class="section">
+<h2>Шаурма</h2>
+<div class="products">
+<div class="product"><span>Куриная шаурма</span><span class="price">Уточняется</span></div>
+<div class="product"><span>Свиная шаурма</span><span class="price">Уточняется</span></div>
+<div class="product"><span>Шаурма с люля-кебаб</span><span class="price">Уточняется</span></div>
+</div>
+</section>
+
+<section class="section">
+<h2>Шашлык и гриль</h2>
+<div class="products">
+<div class="product"><span>Рёбрышки</span><span class="price">1 200 ₽ / кг</span></div>
+<div class="product"><span>Карбонат</span><span class="price">1 200 ₽ / кг</span></div>
+<div class="product"><span>Шейка</span><span class="price">1 800 ₽ / кг</span></div>
+<div class="product"><span>Куриный шашлык</span><span class="price">1 000 ₽ / кг</span></div>
+<div class="product"><span>Бёдра</span><span class="price">1 000 ₽ / кг</span></div>
+<div class="product"><span>Крылышки</span><span class="price">1 000 ₽ / кг</span></div>
+<div class="product"><span>Голень</span><span class="price">1 000 ₽ / кг</span></div>
+<div class="product"><span>Филе</span><span class="price">1 000 ₽ / кг</span></div>
+<div class="product"><span>Курица гриль</span><span class="price">800 ₽ / шт.</span></div>
+</div>
+</section>
+
+<section class="section">
+<h2>Люля-кебаб</h2>
+<div class="products">
+<div class="product"><span>Куриный</span><span class="price">300 ₽ / шт.</span></div>
+<div class="product"><span>Говяжий</span><span class="price">350 ₽ / шт.</span></div>
+<div class="product"><span>Баранина</span><span class="price">400 ₽ / шт.</span></div>
+</div>
+</section>
+
+<section class="section">
+<h2>Полуфабрикаты</h2>
+<div class="products">
+<div class="product"><span>Пельмени свино-говяжьи</span><span class="price">650 ₽ / кг</span></div>
+<div class="product"><span>Пельмени куриные</span><span class="price">600 ₽ / кг</span></div>
+<div class="product"><span>Пельмени говяжьи</span><span class="price">700 ₽ / кг</span></div>
+<div class="product"><span>Грузинские хинкали</span><span class="price">800 ₽ / кг</span></div>
+<div class="product"><span>Голубцы</span><span class="price">700 ₽ / кг</span></div>
+<div class="product"><span>Долма в виноградных листьях</span><span class="price">800 ₽ / кг</span></div>
+<div class="product"><span>Котлеты</span><span class="price">750 ₽ / кг</span></div>
+<div class="product"><span>Манты</span><span class="price">800 ₽ / кг</span></div>
+</div>
+</section>
+
+<section class="section">
+<h2>Выпечка и дополнения</h2>
+<div class="products">
+<div class="product"><span>Пирожки</span><span class="price">Уточняется</span></div>
+<div class="product"><span>Чебуреки</span><span class="price">Уточняется</span></div>
+<div class="product"><span>Лаваш</span><span class="price">50 ₽ / шт.</span></div>
+<div class="product"><span>Салфетки</span><span class="price">Бесплатно</span></div>
+</div>
+</section>
+
+<section class="section">
+<h2>Соусы · 50 мл</h2>
+<div class="products">
+<div class="product"><span>Томатный</span><span class="price">100 ₽</span></div>
+<div class="product"><span>Майонезный</span><span class="price">100 ₽</span></div>
+<div class="product"><span>Сырный</span><span class="price">100 ₽</span></div>
+</div>
+</section>
+
+<section class="section">
+<h2>Напитки</h2>
+<div class="products">
+<div class="product"><span>Palпи</span><span class="price">Уточняется</span></div>
+<div class="product"><span>BonAqua</span><span class="price">Уточняется</span></div>
+<div class="product"><span>Burn Energy</span><span class="price">130 ₽</span></div>
+<div class="product"><span>Сок «Добрый»</span><span class="price">Уточняется</span></div>
+<div class="product"><span>Чай Rich</span><span class="price">150 ₽</span></div>
+<div class="product"><span>Лимонады</span><span class="price">100 ₽</span></div>
+</div>
+</section>
+
+<section class="section">
+<h2>Доставка</h2>
+<div class="delivery">
+<p>Заказ до 4 000 ₽ — доставка 350 ₽</p>
+<p>Заказ от 4 000 ₽ — бесплатно</p>
+<p>Доставка по городу</p>
+<p>Продукция готовится под заказ</p>
+</div>
+</section>
+
+<section class="section">
+<h2>Контакты</h2>
+<div class="contact">
+<p style="font-size:25px">Карапет</p>
+<p class="phone">+7 908 027-70-31</p>
+<a class="button" href="tel:+79080277031">Позвонить</a>
+<a class="button" href="https://vk.ru/id310896404" target="_blank" rel="noopener">ВКонтакте</a>
+<p>Адрес:</p>
+<p class="address">мкр. Чкаловский, 46А</p>
+<a class="button" href="https://yandex.ru/maps/-/CXD9zQjX" target="_blank" rel="noopener">Открыть на карте</a>
+</div>
+</section>
+
+</main>
+<footer>© Карапет · Домашний вкус. С душой.</footer>
+</body>
+</html>

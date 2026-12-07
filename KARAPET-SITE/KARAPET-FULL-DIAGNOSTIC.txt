@@ -1,0 +1,295 @@
+﻿======================================================
+              KARAPET FULL DIAGNOSTIC
+======================================================
+Дата: 07.12.2026 22:09:38
+Файл: E:\KARAPET-SITE\index.html
+Размер: 62803 байт
+Изменён: 12/07/2026 22:06:16
+
+========== 1. HTML STRUCTURE ==========
+html : open=1 close=1 [OK]
+head : open=1 close=1 [OK]
+body : open=1 close=1 [OK]
+header : open=1 close=1 [OK]
+main : open=1 close=1 [OK]
+section : open=11 close=11 [OK]
+nav : open=1 close=1 [OK]
+footer : open=1 close=1 [OK]
+style : open=8 close=8 [OK]
+script : open=1 close=1 [OK]
+div : open=72 close=72 [OK]
+form : open=0 close=0 [OK]
+button : open=8 close=8 [OK]
+
+========== 2. PRODUCT CATALOG ==========
+Карточки товаров: 36
+Символов рубля: 34
+Сеток товаров: 7
+Название/цена встречаются в HTML: True
+Секции: 11
+SECTION | id=1 | class=section tab-panel | tab=1
+SECTION | id=2 | class=section tab-panel | tab=2
+SECTION | id=3 | class=section tab-panel | tab=3
+SECTION | id=4 | class=section tab-panel | tab=4
+SECTION | id=5 | class=section tab-panel | tab=5
+SECTION | id=6 | class=section tab-panel | tab=6
+SECTION | id=7 | class=section tab-panel | tab=7
+SECTION | id=8 | class=section tab-panel | tab=8
+SECTION | id=9 | class=section tab-panel | tab=9
+SECTION | id=10 | class=section tab-panel | tab=10
+SECTION | id= | class=karapet-contact-final | tab=
+
+========== 3. TABS / NAVIGATION ==========
+BUTTON | target=1 | text=Шаурма
+BUTTON | target=2 | text=Шашлык и гриль
+BUTTON | target=3 | text=Люля-кебаб
+BUTTON | target=4 | text=Полуфабрикаты
+BUTTON | target=5 | text=Выпечка и дополнения
+BUTTON | target=6 | text=Соусы · 50 мл
+BUTTON | target=7 | text=Напитки
+BUTTON | target=8 | text=Доставка
+PANEL | data-tab-id=1
+PANEL | data-tab-id=2
+PANEL | data-tab-id=3
+PANEL | data-tab-id=4
+PANEL | data-tab-id=5
+PANEL | data-tab-id=6
+PANEL | data-tab-id=7
+PANEL | data-tab-id=8
+PANEL | data-tab-id=9
+PANEL | data-tab-id=10
+Кнопок: 8
+Панелей: 10
+JS-функция showTab: 6
+data-tab-target без панели: 0
+data-tab-id без кнопки: 2
+
+========== 4. CSS / STYLES ==========
+Количество STYLE-блоков: 8
+
+--- STYLE 1 ---
+ID: 
+Размер CSS: 7706
+Скобки: открыто=74 закрыто=74
+CSS body : margin:0;background:#211b16;color:#f1e4d3; font-family:Georgia,serif;
+CSS body : margin: 0; background: radial-gradient(ellipse at top, #493523 0%, transparent 55%), var(--k-bg); color: var(--k-text); font-family: Georgia, "Times New Roman", serif; line-height: 1.65;
+CSS header : text-align:center;padding:65px 15px; background:linear-gradient(135deg,#795237,#34251b); border-bottom:3px solid #a77a50;
+CSS header : position: relative; overflow: hidden; text-align: center; padding: 48px 18px 38px; background: linear-gradient(135deg, #795237, #34251b 75%); border-bottom: 2px solid var(--k-gold); box-shadow: var(--k-shadow);
+CSS main : max-width:1000px;margin:30px auto;padding:15px
+CSS main : max-width: 1100px; margin: 28px auto; padding: 0 16px;
+CSS .section : background:#30251d;border:1px solid #654b35; border-radius:16px;padding:24px;margin-bottom:22px;
+CSS .section : background: linear-gradient(145deg, #35291f, #2b211a); border: 1px solid var(--k-border); border-radius: 18px; padding: clamp(18px, 3vw, 30px); margin-bottom: 24px; box-shadow: var(--k-shadow);
+CSS .product : display:flex;justify-content:space-between; align-items:center;gap:10px; background:#3a2b20;border:1px solid #705238; border-radius:10px;padding:15px;
+CSS .product : padding:12px;font-size:14px
+CSS .product : display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px; background: linear-gradient(145deg, #493523, #38291f); border: 1px solid #79583b; border-radius: 13px; transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+CSS .product : padding: 14px;
+CSS .products : display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px;
+CSS .products : display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px;
+CSS .products : grid-template-columns: 1fr;
+CSS .tab-panel : display: none !important;
+CSS .tab-panel : display: none !important;
+CSS .tab-panel.active : display: block !important; animation: karapet-enter .35s ease both;
+CSS .tab-panel.active : display: block !important; animation: karapetSlide .35s ease both;
+CSS .delivery : background:#493523;border:1px solid #9a7047; border-radius:12px;padding:20px;text-align:center;line-height:1.8
+CSS .delivery : background: linear-gradient(135deg, #60432d, #3c2b20); border: 1px solid var(--k-gold); border-radius: 16px; padding: 24px; text-align: center; line-height: 1.9; box-shadow: var(--k-shadow);
+CSS .contact : text-align:center;line-height:1.8
+CSS .contact : text-align: center; line-height: 1.9;
+CSS footer : text-align:center;padding:25px;color:#a9947f
+CSS footer : margin-top: 35px; padding: 28px 16px; text-align: center; color: var(--k-muted); background: linear-gradient(135deg, #493523, #211b16); border-top: 2px solid var(--k-border);
+
+--- STYLE 2 ---
+ID: 
+Размер CSS: 6612
+Скобки: открыто=54 закрыто=54
+CSS body : margin: 0; background: radial-gradient(ellipse at top, #493523 0%, transparent 55%), var(--k-bg); color: var(--k-text); font-family: Georgia, "Times New Roman", serif; line-height: 1.65;
+CSS header : box-sizing: border-box;
+CSS header : position: relative; overflow: hidden; text-align: center; padding: 48px 18px 38px; background: linear-gradient(135deg, #795237, #34251b 75%); border-bottom: 2px solid var(--k-gold); box-shadow: var(--k-shadow);
+CSS main : max-width: 1100px; margin: 28px auto; padding: 0 16px;
+CSS .section : background: linear-gradient(145deg, #35291f, #2b211a); border: 1px solid var(--k-border); border-radius: 18px; padding: clamp(18px, 3vw, 30px); margin-bottom: 24px; box-shadow: var(--k-shadow);
+CSS .product : display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px; background: linear-gradient(145deg, #493523, #38291f); border: 1px solid #79583b; border-radius: 13px; transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+CSS .product : padding: 14px;
+CSS .products : display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px;
+CSS .products : grid-template-columns: 1fr;
+CSS .tab-panel : display: none !important;
+CSS .tab-panel : display: none !important;
+CSS .tab-panel.active : display: block !important; animation: karapet-enter .35s ease both;
+CSS .tab-panel.active : display: block !important; animation: karapetSlide .35s ease both;
+CSS .delivery : background: linear-gradient(135deg, #60432d, #3c2b20); border: 1px solid var(--k-gold); border-radius: 16px; padding: 24px; text-align: center; line-height: 1.9; box-shadow: var(--k-shadow);
+CSS .contact : text-align: center; line-height: 1.9;
+CSS footer : margin-top: 35px; padding: 28px 16px; text-align: center; color: var(--k-muted); background: linear-gradient(135deg, #493523, #211b16); border-top: 2px solid var(--k-border);
+
+--- STYLE 3 ---
+ID: karapet-home-design
+Размер CSS: 9438
+Скобки: открыто=78 закрыто=78
+CSS body : margin: 0; background: radial-gradient(ellipse at top, #65452f 0%, transparent 65%), #241a14; color: var(--cream); font-family: Georgia, 'Times New Roman', serif;
+CSS body : margin: 0; background: radial-gradient(ellipse at top, #493523 0%, transparent 55%), var(--k-bg); color: var(--k-text); font-family: Georgia, "Times New Roman", serif; line-height: 1.65;
+CSS header : padding: 22px 14px 18px !important; background: linear-gradient(145deg, #67442d, #38251b 75%) !important; border-bottom: 4px solid #a76b43 !important; box-shadow: 0 8px 25px rgba(0,0,0,.28);
+CSS header : position: relative; overflow: hidden; text-align: center; padding: 48px 18px 38px; background: linear-gradient(135deg, #795237, #34251b 75%); border-bottom: 2px solid var(--k-gold); box-shadow: var(--k-shadow);
+CSS main : width: min(100% - 28px, 1050px); margin: 30px auto; padding: 0;
+CSS main : width: calc(100% - 20px); margin: 17px auto;
+CSS main : max-width: 1100px; margin: 28px auto; padding: 0 16px;
+CSS .section : background: linear-gradient(145deg, #f5e8d4, #e9d5b9) !important; color: var(--text) !important; border: 1px solid #c5a27c !important; border-radius: 17px !important; padding: 25px !important; margin-bottom: 23px !important; box-shadow: 0 9px 24px rgba(0,0,0,.2);
+CSS .section : padding: 17px !important; border-radius: 13px !important;
+CSS .section : background: linear-gradient(145deg, #35291f, #2b211a); border: 1px solid var(--k-border); border-radius: 18px; padding: clamp(18px, 3vw, 30px); margin-bottom: 24px; box-shadow: var(--k-shadow);
+CSS .product : background: rgba(255,255,255,.48) !important; color: #38291f !important; border: 1px solid #d5b995 !important; border-radius: 11px !important; padding: 15px !important; transition: transform .2s ease, box-shadow .2s ease;
+CSS .product : padding: 13px !important;
+CSS .product : display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px; background: linear-gradient(145deg, #493523, #38291f); border: 1px solid #79583b; border-radius: 13px; transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+CSS .product : padding: 14px;
+CSS .products : display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px;
+CSS .products : grid-template-columns: 1fr;
+CSS .products : display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px;
+CSS .products : grid-template-columns: 1fr;
+CSS .tab-panel : display: none !important;
+CSS .tab-panel : display: none !important;
+CSS .tab-panel.active : display: block !important; animation: karapet-enter .35s ease both;
+CSS .tab-panel.active : display: block !important; animation: karapetSlide .35s ease both;
+CSS .delivery : background: #e3c9a7 !important; border: 1px solid #bd9368 !important; border-radius: 13px !important; color: #493326 !important; padding: 20px !important;
+CSS .delivery : background: linear-gradient(135deg, #60432d, #3c2b20); border: 1px solid var(--k-gold); border-radius: 16px; padding: 24px; text-align: center; line-height: 1.9; box-shadow: var(--k-shadow);
+CSS .contact : color: #493326 !important;
+CSS .contact : text-align: center; line-height: 1.9;
+CSS footer : color: #d3b99d !important; padding: 25px 12px;
+CSS footer : margin-top: 35px; padding: 28px 16px; text-align: center; color: var(--k-muted); background: linear-gradient(135deg, #493523, #211b16); border-top: 2px solid var(--k-border);
+
+--- STYLE 4 ---
+ID: karapet-tabs-style
+Размер CSS: 7547
+Скобки: открыто=64 закрыто=64
+CSS body : margin: 0; background: radial-gradient(ellipse at top, #493523 0%, transparent 55%), var(--k-bg); color: var(--k-text); font-family: Georgia, "Times New Roman", serif; line-height: 1.65;
+CSS header : position: relative; overflow: hidden; text-align: center; padding: 48px 18px 38px; background: linear-gradient(135deg, #795237, #34251b 75%); border-bottom: 2px solid var(--k-gold); box-shadow: var(--k-shadow);
+CSS main : max-width: 1100px; margin: 28px auto; padding: 0 16px;
+CSS .section : background: linear-gradient(145deg, #35291f, #2b211a); border: 1px solid var(--k-border); border-radius: 18px; padding: clamp(18px, 3vw, 30px); margin-bottom: 24px; box-shadow: var(--k-shadow);
+CSS .product : display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px; background: linear-gradient(145deg, #493523, #38291f); border: 1px solid #79583b; border-radius: 13px; transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+CSS .product : padding: 14px;
+CSS .products : display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px;
+CSS .products : grid-template-columns: 1fr;
+CSS #karapet-tabs : display:flex; gap:9px; padding:12px 5px 18px; overflow-x:auto; scrollbar-width:thin; scrollbar-color:#a96b43 #302219; position:sticky; top:0; z-index:20; background:rgba(43,30,21,.96); backdrop-filter:blur(12px); border-bottom:1px solid #795238;
+CSS .tab-panel : display:none !important;
+CSS .tab-panel : display: none !important;
+CSS .tab-panel : display: none !important;
+CSS .tab-panel.active : display:block !important; animation:karapetPageIn .42s ease both;
+CSS .tab-panel.active : display: block !important; animation: karapet-enter .35s ease both;
+CSS .tab-panel.active : display: block !important; animation: karapetSlide .35s ease both;
+CSS .delivery : background: linear-gradient(135deg, #60432d, #3c2b20); border: 1px solid var(--k-gold); border-radius: 16px; padding: 24px; text-align: center; line-height: 1.9; box-shadow: var(--k-shadow);
+CSS .contact : text-align: center; line-height: 1.9;
+CSS footer : margin-top: 35px; padding: 28px 16px; text-align: center; color: var(--k-muted); background: linear-gradient(135deg, #493523, #211b16); border-top: 2px solid var(--k-border);
+
+--- STYLE 5 ---
+ID: karapet-wood-fire
+Размер CSS: 9850
+Скобки: открыто=58 закрыто=58
+CSS body : margin: 0 !important; color: var(--wood-cream) !important; background: radial-gradient(ellipse at 50% 0%, rgba(126,76,43,.22), transparent 55%), repeating-linear-gradient( 94deg, rgba(255,255,255,.012) 0px, rgba(255,255,255,.012) 1px, transparent 1px, transparent 7px ), linear-gr...
+CSS header : padding: 23px 12px 30px !important;
+CSS .product : padding: 14px !important;
+CSS #karapet-tabs : width: calc(100% - 16px); margin: 12px 8px !important; padding: 9px !important; gap: 7px !important;
+CSS .tab-panel.active : display: block !important; animation: woodPanelIn .4s ease both;
+
+--- STYLE 6 ---
+ID: karapet-contact-extra
+Размер CSS: 1685
+Скобки: открыто=13 закрыто=13
+
+--- STYLE 7 ---
+ID: karapet-order-bar-style
+Размер CSS: 1294
+Скобки: открыто=8 закрыто=8
+
+--- STYLE 8 ---
+ID: karapet-premium-blocks
+Размер CSS: 4947
+Скобки: открыто=37 закрыто=37
+
+Количество !important: 166
+Количество CSS @keyframes: 10
+
+========== 5. JAVASCRIPT ==========
+SCRIPT-блоков: 1
+SCRIPT 1 | id=karapet-tabs-script | chars=1449
+  showTab: True
+  addEventListener: True
+  querySelector: True
+
+========== 6. IDS / LINKS ==========
+Всего ID: 21
+Уникальных ID: 21
+Ссылок A: 12
+
+========== 7. IMAGES / ASSETS ==========
+IMG-тегов: 3
+LOCAL IMAGE: logo-banner.jpg | exists=True | alt=Шаурма и шашлык
+LOCAL IMAGE: vk-qr.png | exists=True | alt=QR-код ВКонтакте Карапет
+LOCAL IMAGE: vk-qr.png | exists=True | alt=QR-код VK Карапет
+
+ФАЙЛЫ В ПАПКЕ САЙТА:
+index.backup-20261207-215546.html | 52653 bytes
+index.before-contacts-20261207-215305.html | 49093 bytes
+index.before-contacts-20261207-215436.html | 51305 bytes
+index.before-final-theme-20261207-214749.html | 40186 bytes
+index.before-footer-20261207-213045.html | 16072 bytes
+index.before-order-bar-20261207-215818.html | 52705 bytes
+index.before-premium-redesign-20261207-220300.html | 54382 bytes
+index.before-tabs-20261207-212850.html | 11464 bytes
+index.before-wood-fire-20261207-215028.html | 44693 bytes
+index.before-wood-fire-blocks-20261207-220610.html | 54382 bytes
+index.design-backup-20261207-214441.html | 20206 bytes
+index.html | 62803 bytes
+index.html.backup | 7519 bytes
+index.html.before-banner-20261207-210031.bak | 7519 bytes
+index.html.before-logo-width.bak | 7514 bytes
+index.html.before-wide-banner-20261207-211313.bak | 7519 bytes
+index.html.responsive-logo.bak | 7519 bytes
+index.safety-20261207-213725.html | 13430 bytes
+logo.webp | 84698 bytes
+logo-banner.jpg | 559026 bytes
+logo-banner.png | 2740923 bytes
+vk-qr.before-20261207-215436.png | 594 bytes
+vk-qr.png | 681 bytes
+
+Ключевые изображения:
+logo-banner.jpg: True
+vk-qr.png: True
+
+========== 8. BUSINESS INFORMATION ==========
+VK: True
+Телефон: True
+Адрес: True
+Яндекс Карты: True
+Условие 4000: True
+Стоимость доставки 350: True
+Баннер: True
+QR-ссылка: True
+Кнопка меню: True
+Тема WOOD & FIRE: True
+
+========== 9. OLD / INJECTED BLOCKS ==========
+KARAPET UNIFIED DESIGN START : 4
+KARAPET UNIFIED DESIGN END : 4
+karapet-wood-fire : 1
+karapet-contact-extra : 1
+karapet-order-bar-style : 1
+KARAPET ORDER BAR START : 1
+KARAPET HERO START : 1
+KARAPET DELIVERY START : 1
+KARAPET CONTACT START : 1
+KARAPET CONTACT CARD START : 1
+karapet-premium-blocks : 1
+
+========== 10. AVAILABLE BACKUPS ==========
+index.html | 62803 bytes | products=36 | prices=34 | 12/07/2026 22:06:16
+index.before-wood-fire-blocks-20261207-220610.html | 54382 bytes | products=36 | prices=30 | 12/07/2026 21:58:19
+index.before-premium-redesign-20261207-220300.html | 54382 bytes | products=36 | prices=30 | 12/07/2026 21:58:19
+index.before-order-bar-20261207-215818.html | 52705 bytes | products=36 | prices=30 | 12/07/2026 21:55:49
+index.backup-20261207-215546.html | 52653 bytes | products=36 | prices=30 | 12/07/2026 21:54:39
+index.before-contacts-20261207-215436.html | 51305 bytes | products=36 | prices=30 | 12/07/2026 21:53:09
+index.before-contacts-20261207-215305.html | 49093 bytes | products=36 | prices=30 | 12/07/2026 21:50:29
+index.before-wood-fire-20261207-215028.html | 44693 bytes | products=36 | prices=30 | 12/07/2026 21:47:49
+index.before-final-theme-20261207-214749.html | 40186 bytes | products=36 | prices=30 | 12/07/2026 21:44:42
+index.design-backup-20261207-214441.html | 20206 bytes | products=36 | prices=30 | 12/07/2026 21:37:26
+index.safety-20261207-213725.html | 13430 bytes | products=0 | prices=0 | 12/07/2026 21:30:46
+index.before-footer-20261207-213045.html | 16072 bytes | products=36 | prices=30 | 12/07/2026 21:28:51
+
+========== 11. AUTOMATIC WARNINGS ==========
+WARNING: Много CSS-блоков. Нужно проверить порядок и дубли.
+WARNING: Количество вкладок не равно количеству панелей.
+
+========== END OF REPORT ==========

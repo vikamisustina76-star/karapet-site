@@ -1,0 +1,1886 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Карапет — ассортимент</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0;background:#211b16;color:#f1e4d3;
+ font-family:Georgia,serif;
+}
+header{
+ text-align:center;padding:65px 15px;
+ background:linear-gradient(135deg,#795237,#34251b);
+ border-bottom:3px solid #a77a50;
+}
+h1{font-size:clamp(34px,7vw,60px);margin:0}
+header p{color:#e1c4a3;font-size:18px}
+main{max-width:1000px;margin:30px auto;padding:15px}
+.section{
+ background:#30251d;border:1px solid #654b35;
+ border-radius:16px;padding:24px;margin-bottom:22px;
+}
+h2{color:#d5a779;text-align:center;margin-top:0}
+.products{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:12px;
+}
+.product{
+ display:flex;justify-content:space-between;
+ align-items:center;gap:10px;
+ background:#3a2b20;border:1px solid #705238;
+ border-radius:10px;padding:15px;
+}
+.price{color:#edc18f;font-weight:bold;white-space:nowrap}
+.note{text-align:center;color:#cbb59c}
+.delivery{
+ background:#493523;border:1px solid #9a7047;
+ border-radius:12px;padding:20px;text-align:center;line-height:1.8
+}
+.contact{text-align:center;line-height:1.8}
+.phone{font-size:25px;color:#edc69c}
+.button{
+ display:inline-block;padding:13px 22px;margin:6px;
+ background:#91623e;color:white;text-decoration:none;
+ border-radius:9px
+}
+.button:hover{background:#b17d50}
+.address{font-size:19px;color:#edc69c}
+footer{text-align:center;padding:25px;color:#a9947f}
+@media(max-width:500px){
+ .section{padding:16px}
+ .product{padding:12px;font-size:14px}
+}
+.logo {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+/* KARAPET TABS START */
+#karapet-tabs {
+    max-width: 1100px;
+    margin: 22px auto;
+    padding: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    background: #30251d;
+    border: 1px solid #79583b;
+    border-radius: 18px;
+}
+.tab-button {
+    border: 1px solid #98704d;
+    border-radius: 12px;
+    padding: 12px 18px;
+    background: #493523;
+    color: #f3dfc5;
+    font: inherit;
+    cursor: pointer;
+    transition: background .25s, transform .25s, box-shadow .25s;
+}
+.tab-button:hover {
+    background: #795237;
+    transform: translateY(-2px);
+}
+.tab-button.active {
+    background: #a5683f;
+    color: #fff8ed;
+    box-shadow: 0 5px 18px #0005;
+}
+.tab-panel {
+    display: none !important;
+}
+.tab-panel.active {
+    display: block !important;
+    animation: karapet-enter .35s ease both;
+}
+@keyframes karapet-enter {
+    from { opacity: 0; transform: translateX(22px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+@media(max-width:600px) {
+    #karapet-tabs { margin: 12px; }
+    .tab-button { flex: 1 1 42%; }
+}
+/* KARAPET TABS END */
+
+/* KARAPET UNIFIED DESIGN START */
+
+:root {
+    --k-bg: #211b16;
+    --k-panel: #30251d;
+    --k-card: #3a2b20;
+    --k-card-hover: #493523;
+    --k-border: #79583b;
+    --k-gold: #d5a779;
+    --k-caramel: #edc18f;
+    --k-text: #f1e4d3;
+    --k-muted: #cbb59c;
+    --k-shadow: 0 12px 35px rgba(0,0,0,.24);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background:
+        radial-gradient(ellipse at top, #493523 0%, transparent 55%),
+        var(--k-bg);
+    color: var(--k-text);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.65;
+}
+
+header {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    padding: 48px 18px 38px;
+    background: linear-gradient(135deg, #795237, #34251b 75%);
+    border-bottom: 2px solid var(--k-gold);
+    box-shadow: var(--k-shadow);
+}
+
+header .logo {
+    display: block;
+    max-width: min(100%, 850px);
+    max-height: 360px;
+    object-fit: contain;
+    margin: 0 auto 15px;
+    border-radius: 12px;
+}
+
+header p {
+    color: #ead0ad;
+    font-size: 18px;
+}
+
+h1, h2, h3 {
+    color: var(--k-gold);
+    line-height: 1.25;
+}
+
+h1 {
+    font-size: clamp(32px, 6vw, 58px);
+}
+
+h2 {
+    text-align: center;
+    margin-top: 0;
+}
+
+main {
+    max-width: 1100px;
+    margin: 28px auto;
+    padding: 0 16px;
+}
+
+.section {
+    background: linear-gradient(145deg, #35291f, #2b211a);
+    border: 1px solid var(--k-border);
+    border-radius: 18px;
+    padding: clamp(18px, 3vw, 30px);
+    margin-bottom: 24px;
+    box-shadow: var(--k-shadow);
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 14px;
+}
+
+.product {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    background: linear-gradient(145deg, #493523, #38291f);
+    border: 1px solid #79583b;
+    border-radius: 13px;
+    transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+
+.product:hover {
+    transform: translateY(-4px);
+    border-color: var(--k-gold);
+    box-shadow: 0 9px 22px #0005;
+}
+
+.price {
+    color: var(--k-caramel);
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.note {
+    color: var(--k-muted);
+    text-align: center;
+}
+
+.delivery {
+    background: linear-gradient(135deg, #60432d, #3c2b20);
+    border: 1px solid var(--k-gold);
+    border-radius: 16px;
+    padding: 24px;
+    text-align: center;
+    line-height: 1.9;
+    box-shadow: var(--k-shadow);
+}
+
+.button,
+button:not(.tab-button) {
+    display: inline-block;
+    padding: 12px 21px;
+    margin: 5px;
+    color: #fff3e3;
+    background: linear-gradient(135deg, #986743, #67442e);
+    border: 1px solid #c09263;
+    border-radius: 11px;
+    text-decoration: none;
+    font: inherit;
+    cursor: pointer;
+    transition: transform .2s, filter .2s, box-shadow .2s;
+}
+
+.button:hover,
+button:not(.tab-button):hover {
+    transform: translateY(-2px);
+    filter: brightness(1.16);
+    box-shadow: 0 7px 18px #0005;
+}
+
+.contact {
+    text-align: center;
+    line-height: 1.9;
+}
+
+.phone {
+    color: var(--k-caramel);
+    font-size: clamp(22px, 4vw, 30px);
+    font-weight: bold;
+}
+
+.address {
+    color: var(--k-text);
+}
+
+footer {
+    margin-top: 35px;
+    padding: 28px 16px;
+    text-align: center;
+    color: var(--k-muted);
+    background: linear-gradient(135deg, #493523, #211b16);
+    border-top: 2px solid var(--k-border);
+}
+
+/* Навигация */
+#karapet-tabs {
+    max-width: 1100px;
+    margin: 24px auto;
+    padding: 13px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    background: #30251d;
+    border: 1px solid var(--k-border);
+    border-radius: 17px;
+    box-shadow: var(--k-shadow);
+}
+
+#karapet-tabs .tab-button {
+    padding: 12px 19px;
+    color: var(--k-text);
+    background: linear-gradient(145deg, #493523, #35271d);
+    border: 1px solid #79583b;
+    border-radius: 11px;
+    font: inherit;
+    cursor: pointer;
+    transition: all .25s ease;
+}
+
+#karapet-tabs .tab-button:hover {
+    transform: translateY(-3px);
+    border-color: var(--k-gold);
+    background: #60432d;
+}
+
+#karapet-tabs .tab-button.active {
+    color: #fff7eb;
+    background: linear-gradient(135deg, #a4774f, #795237);
+    border-color: #e0b687;
+    box-shadow: 0 5px 18px #0005;
+}
+
+.tab-panel {
+    display: none !important;
+}
+
+.tab-panel.active {
+    display: block !important;
+    animation: karapetSlide .35s ease both;
+}
+
+@keyframes karapetSlide {
+    from {
+        opacity: 0;
+        transform: translateX(24px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@media(max-width: 650px) {
+    #karapet-tabs {
+        margin: 14px 10px;
+        gap: 7px;
+    }
+
+    #karapet-tabs .tab-button {
+        flex: 1 1 42%;
+        padding: 11px 8px;
+        font-size: 14px;
+    }
+
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .product {
+        padding: 14px;
+    }
+}
+
+/* KARAPET UNIFIED DESIGN END */
+</style>
+<style>
+/* KARAPET WIDE RESPONSIVE BANNER */
+header .logo, .logo {
+    display: block !important;
+    width: 100% !important;
+    max-width: 1200px !important;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    margin: 0 auto !important;
+}
+header { box-sizing: border-box; }
+@media (max-width: 600px) {
+    header .logo, .logo {
+        width: 100% !important;
+        max-width: 100% !important;
+        height: auto !important;
+    }
+}
+/* END KARAPET WIDE RESPONSIVE BANNER */
+
+/* KARAPET TABS START */
+#karapet-tabs {
+    max-width: 1100px;
+    margin: 22px auto;
+    padding: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    background: #30251d;
+    border: 1px solid #79583b;
+    border-radius: 18px;
+}
+.tab-button {
+    border: 1px solid #98704d;
+    border-radius: 12px;
+    padding: 12px 18px;
+    background: #493523;
+    color: #f3dfc5;
+    font: inherit;
+    cursor: pointer;
+    transition: background .25s, transform .25s, box-shadow .25s;
+}
+.tab-button:hover {
+    background: #795237;
+    transform: translateY(-2px);
+}
+.tab-button.active {
+    background: #a5683f;
+    color: #fff8ed;
+    box-shadow: 0 5px 18px #0005;
+}
+.tab-panel {
+    display: none !important;
+}
+.tab-panel.active {
+    display: block !important;
+    animation: karapet-enter .35s ease both;
+}
+@keyframes karapet-enter {
+    from { opacity: 0; transform: translateX(22px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+@media(max-width:600px) {
+    #karapet-tabs { margin: 12px; }
+    .tab-button { flex: 1 1 42%; }
+}
+/* KARAPET TABS END */
+
+/* KARAPET UNIFIED DESIGN START */
+
+:root {
+    --k-bg: #211b16;
+    --k-panel: #30251d;
+    --k-card: #3a2b20;
+    --k-card-hover: #493523;
+    --k-border: #79583b;
+    --k-gold: #d5a779;
+    --k-caramel: #edc18f;
+    --k-text: #f1e4d3;
+    --k-muted: #cbb59c;
+    --k-shadow: 0 12px 35px rgba(0,0,0,.24);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background:
+        radial-gradient(ellipse at top, #493523 0%, transparent 55%),
+        var(--k-bg);
+    color: var(--k-text);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.65;
+}
+
+header {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    padding: 48px 18px 38px;
+    background: linear-gradient(135deg, #795237, #34251b 75%);
+    border-bottom: 2px solid var(--k-gold);
+    box-shadow: var(--k-shadow);
+}
+
+header .logo {
+    display: block;
+    max-width: min(100%, 850px);
+    max-height: 360px;
+    object-fit: contain;
+    margin: 0 auto 15px;
+    border-radius: 12px;
+}
+
+header p {
+    color: #ead0ad;
+    font-size: 18px;
+}
+
+h1, h2, h3 {
+    color: var(--k-gold);
+    line-height: 1.25;
+}
+
+h1 {
+    font-size: clamp(32px, 6vw, 58px);
+}
+
+h2 {
+    text-align: center;
+    margin-top: 0;
+}
+
+main {
+    max-width: 1100px;
+    margin: 28px auto;
+    padding: 0 16px;
+}
+
+.section {
+    background: linear-gradient(145deg, #35291f, #2b211a);
+    border: 1px solid var(--k-border);
+    border-radius: 18px;
+    padding: clamp(18px, 3vw, 30px);
+    margin-bottom: 24px;
+    box-shadow: var(--k-shadow);
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 14px;
+}
+
+.product {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    background: linear-gradient(145deg, #493523, #38291f);
+    border: 1px solid #79583b;
+    border-radius: 13px;
+    transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+
+.product:hover {
+    transform: translateY(-4px);
+    border-color: var(--k-gold);
+    box-shadow: 0 9px 22px #0005;
+}
+
+.price {
+    color: var(--k-caramel);
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.note {
+    color: var(--k-muted);
+    text-align: center;
+}
+
+.delivery {
+    background: linear-gradient(135deg, #60432d, #3c2b20);
+    border: 1px solid var(--k-gold);
+    border-radius: 16px;
+    padding: 24px;
+    text-align: center;
+    line-height: 1.9;
+    box-shadow: var(--k-shadow);
+}
+
+.button,
+button:not(.tab-button) {
+    display: inline-block;
+    padding: 12px 21px;
+    margin: 5px;
+    color: #fff3e3;
+    background: linear-gradient(135deg, #986743, #67442e);
+    border: 1px solid #c09263;
+    border-radius: 11px;
+    text-decoration: none;
+    font: inherit;
+    cursor: pointer;
+    transition: transform .2s, filter .2s, box-shadow .2s;
+}
+
+.button:hover,
+button:not(.tab-button):hover {
+    transform: translateY(-2px);
+    filter: brightness(1.16);
+    box-shadow: 0 7px 18px #0005;
+}
+
+.contact {
+    text-align: center;
+    line-height: 1.9;
+}
+
+.phone {
+    color: var(--k-caramel);
+    font-size: clamp(22px, 4vw, 30px);
+    font-weight: bold;
+}
+
+.address {
+    color: var(--k-text);
+}
+
+footer {
+    margin-top: 35px;
+    padding: 28px 16px;
+    text-align: center;
+    color: var(--k-muted);
+    background: linear-gradient(135deg, #493523, #211b16);
+    border-top: 2px solid var(--k-border);
+}
+
+/* Навигация */
+#karapet-tabs {
+    max-width: 1100px;
+    margin: 24px auto;
+    padding: 13px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    background: #30251d;
+    border: 1px solid var(--k-border);
+    border-radius: 17px;
+    box-shadow: var(--k-shadow);
+}
+
+#karapet-tabs .tab-button {
+    padding: 12px 19px;
+    color: var(--k-text);
+    background: linear-gradient(145deg, #493523, #35271d);
+    border: 1px solid #79583b;
+    border-radius: 11px;
+    font: inherit;
+    cursor: pointer;
+    transition: all .25s ease;
+}
+
+#karapet-tabs .tab-button:hover {
+    transform: translateY(-3px);
+    border-color: var(--k-gold);
+    background: #60432d;
+}
+
+#karapet-tabs .tab-button.active {
+    color: #fff7eb;
+    background: linear-gradient(135deg, #a4774f, #795237);
+    border-color: #e0b687;
+    box-shadow: 0 5px 18px #0005;
+}
+
+.tab-panel {
+    display: none !important;
+}
+
+.tab-panel.active {
+    display: block !important;
+    animation: karapetSlide .35s ease both;
+}
+
+@keyframes karapetSlide {
+    from {
+        opacity: 0;
+        transform: translateX(24px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@media(max-width: 650px) {
+    #karapet-tabs {
+        margin: 14px 10px;
+        gap: 7px;
+    }
+
+    #karapet-tabs .tab-button {
+        flex: 1 1 42%;
+        padding: 11px 8px;
+        font-size: 14px;
+    }
+
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .product {
+        padding: 14px;
+    }
+}
+
+/* KARAPET UNIFIED DESIGN END */
+</style>
+<style id="karapet-home-design">
+/* KARAPET — COZY HOMEMADE STYLE */
+:root {
+    --coffee: #302219;
+    --coffee-light: #493326;
+    --cream: #f3e5cf;
+    --cream-dark: #e7d2b5;
+    --terracotta: #a95732;
+    --terracotta-light: #c4774d;
+    --text: #39291e;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    margin: 0;
+    background:
+        radial-gradient(ellipse at top, #65452f 0%, transparent 65%),
+        #241a14;
+    color: var(--cream);
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+header {
+    padding: 22px 14px 18px !important;
+    background: linear-gradient(145deg, #67442d, #38251b 75%) !important;
+    border-bottom: 4px solid #a76b43 !important;
+    box-shadow: 0 8px 25px rgba(0,0,0,.28);
+}
+
+header .logo {
+    display: block;
+    width: 100%;
+    max-width: 1050px;
+    max-height: 300px;
+    height: auto;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+header p {
+    color: #f0d7b6 !important;
+    margin: 9px 0 0;
+    letter-spacing: .5px;
+}
+
+main {
+    width: min(100% - 28px, 1050px);
+    margin: 30px auto;
+    padding: 0;
+}
+
+.section {
+    background: linear-gradient(145deg, #f5e8d4, #e9d5b9) !important;
+    color: var(--text) !important;
+    border: 1px solid #c5a27c !important;
+    border-radius: 17px !important;
+    padding: 25px !important;
+    margin-bottom: 23px !important;
+    box-shadow: 0 9px 24px rgba(0,0,0,.2);
+}
+
+.section h2 {
+    color: #75432b !important;
+    font-size: clamp(23px, 4vw, 30px);
+    padding-bottom: 13px;
+    border-bottom: 1px solid #c9aa87;
+    margin-bottom: 20px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 12px;
+}
+
+.product {
+    background: rgba(255,255,255,.48) !important;
+    color: #38291f !important;
+    border: 1px solid #d5b995 !important;
+    border-radius: 11px !important;
+    padding: 15px !important;
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.product:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(75,43,23,.15);
+}
+
+.price {
+    color: #984b2c !important;
+    font-weight: bold;
+}
+
+.note {
+    color: #795b42 !important;
+}
+
+.delivery {
+    background: #e3c9a7 !important;
+    border: 1px solid #bd9368 !important;
+    border-radius: 13px !important;
+    color: #493326 !important;
+    padding: 20px !important;
+}
+
+.contact {
+    color: #493326 !important;
+}
+
+.phone, .address {
+    color: #934b2d !important;
+    font-weight: bold;
+}
+
+.button {
+    display: inline-block;
+    background: linear-gradient(145deg, #ad633d, #874326) !important;
+    color: #fff7ec !important;
+    border: 1px solid #784027;
+    border-radius: 9px !important;
+    padding: 13px 22px !important;
+    text-decoration: none;
+    transition: .2s ease;
+}
+
+.button:hover {
+    background: #bd744b !important;
+    transform: translateY(-2px);
+}
+
+footer {
+    color: #d3b99d !important;
+    padding: 25px 12px;
+}
+
+@media(max-width:600px) {
+    header {
+        padding: 12px 8px !important;
+    }
+
+    header .logo {
+        width: 100%;
+        max-height: 180px;
+    }
+
+    main {
+        width: calc(100% - 20px);
+        margin: 17px auto;
+    }
+
+    .section {
+        padding: 17px !important;
+        border-radius: 13px !important;
+    }
+
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .product {
+        padding: 13px !important;
+    }
+
+    .button {
+        margin: 5px 2px;
+    }
+}
+
+/* KARAPET TABS START */
+#karapet-tabs {
+    max-width: 1100px;
+    margin: 22px auto;
+    padding: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    background: #30251d;
+    border: 1px solid #79583b;
+    border-radius: 18px;
+}
+.tab-button {
+    border: 1px solid #98704d;
+    border-radius: 12px;
+    padding: 12px 18px;
+    background: #493523;
+    color: #f3dfc5;
+    font: inherit;
+    cursor: pointer;
+    transition: background .25s, transform .25s, box-shadow .25s;
+}
+.tab-button:hover {
+    background: #795237;
+    transform: translateY(-2px);
+}
+.tab-button.active {
+    background: #a5683f;
+    color: #fff8ed;
+    box-shadow: 0 5px 18px #0005;
+}
+.tab-panel {
+    display: none !important;
+}
+.tab-panel.active {
+    display: block !important;
+    animation: karapet-enter .35s ease both;
+}
+@keyframes karapet-enter {
+    from { opacity: 0; transform: translateX(22px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+@media(max-width:600px) {
+    #karapet-tabs { margin: 12px; }
+    .tab-button { flex: 1 1 42%; }
+}
+/* KARAPET TABS END */
+
+/* KARAPET UNIFIED DESIGN START */
+
+:root {
+    --k-bg: #211b16;
+    --k-panel: #30251d;
+    --k-card: #3a2b20;
+    --k-card-hover: #493523;
+    --k-border: #79583b;
+    --k-gold: #d5a779;
+    --k-caramel: #edc18f;
+    --k-text: #f1e4d3;
+    --k-muted: #cbb59c;
+    --k-shadow: 0 12px 35px rgba(0,0,0,.24);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background:
+        radial-gradient(ellipse at top, #493523 0%, transparent 55%),
+        var(--k-bg);
+    color: var(--k-text);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.65;
+}
+
+header {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    padding: 48px 18px 38px;
+    background: linear-gradient(135deg, #795237, #34251b 75%);
+    border-bottom: 2px solid var(--k-gold);
+    box-shadow: var(--k-shadow);
+}
+
+header .logo {
+    display: block;
+    max-width: min(100%, 850px);
+    max-height: 360px;
+    object-fit: contain;
+    margin: 0 auto 15px;
+    border-radius: 12px;
+}
+
+header p {
+    color: #ead0ad;
+    font-size: 18px;
+}
+
+h1, h2, h3 {
+    color: var(--k-gold);
+    line-height: 1.25;
+}
+
+h1 {
+    font-size: clamp(32px, 6vw, 58px);
+}
+
+h2 {
+    text-align: center;
+    margin-top: 0;
+}
+
+main {
+    max-width: 1100px;
+    margin: 28px auto;
+    padding: 0 16px;
+}
+
+.section {
+    background: linear-gradient(145deg, #35291f, #2b211a);
+    border: 1px solid var(--k-border);
+    border-radius: 18px;
+    padding: clamp(18px, 3vw, 30px);
+    margin-bottom: 24px;
+    box-shadow: var(--k-shadow);
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 14px;
+}
+
+.product {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    background: linear-gradient(145deg, #493523, #38291f);
+    border: 1px solid #79583b;
+    border-radius: 13px;
+    transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+
+.product:hover {
+    transform: translateY(-4px);
+    border-color: var(--k-gold);
+    box-shadow: 0 9px 22px #0005;
+}
+
+.price {
+    color: var(--k-caramel);
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.note {
+    color: var(--k-muted);
+    text-align: center;
+}
+
+.delivery {
+    background: linear-gradient(135deg, #60432d, #3c2b20);
+    border: 1px solid var(--k-gold);
+    border-radius: 16px;
+    padding: 24px;
+    text-align: center;
+    line-height: 1.9;
+    box-shadow: var(--k-shadow);
+}
+
+.button,
+button:not(.tab-button) {
+    display: inline-block;
+    padding: 12px 21px;
+    margin: 5px;
+    color: #fff3e3;
+    background: linear-gradient(135deg, #986743, #67442e);
+    border: 1px solid #c09263;
+    border-radius: 11px;
+    text-decoration: none;
+    font: inherit;
+    cursor: pointer;
+    transition: transform .2s, filter .2s, box-shadow .2s;
+}
+
+.button:hover,
+button:not(.tab-button):hover {
+    transform: translateY(-2px);
+    filter: brightness(1.16);
+    box-shadow: 0 7px 18px #0005;
+}
+
+.contact {
+    text-align: center;
+    line-height: 1.9;
+}
+
+.phone {
+    color: var(--k-caramel);
+    font-size: clamp(22px, 4vw, 30px);
+    font-weight: bold;
+}
+
+.address {
+    color: var(--k-text);
+}
+
+footer {
+    margin-top: 35px;
+    padding: 28px 16px;
+    text-align: center;
+    color: var(--k-muted);
+    background: linear-gradient(135deg, #493523, #211b16);
+    border-top: 2px solid var(--k-border);
+}
+
+/* Навигация */
+#karapet-tabs {
+    max-width: 1100px;
+    margin: 24px auto;
+    padding: 13px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    background: #30251d;
+    border: 1px solid var(--k-border);
+    border-radius: 17px;
+    box-shadow: var(--k-shadow);
+}
+
+#karapet-tabs .tab-button {
+    padding: 12px 19px;
+    color: var(--k-text);
+    background: linear-gradient(145deg, #493523, #35271d);
+    border: 1px solid #79583b;
+    border-radius: 11px;
+    font: inherit;
+    cursor: pointer;
+    transition: all .25s ease;
+}
+
+#karapet-tabs .tab-button:hover {
+    transform: translateY(-3px);
+    border-color: var(--k-gold);
+    background: #60432d;
+}
+
+#karapet-tabs .tab-button.active {
+    color: #fff7eb;
+    background: linear-gradient(135deg, #a4774f, #795237);
+    border-color: #e0b687;
+    box-shadow: 0 5px 18px #0005;
+}
+
+.tab-panel {
+    display: none !important;
+}
+
+.tab-panel.active {
+    display: block !important;
+    animation: karapetSlide .35s ease both;
+}
+
+@keyframes karapetSlide {
+    from {
+        opacity: 0;
+        transform: translateX(24px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@media(max-width: 650px) {
+    #karapet-tabs {
+        margin: 14px 10px;
+        gap: 7px;
+    }
+
+    #karapet-tabs .tab-button {
+        flex: 1 1 42%;
+        padding: 11px 8px;
+        font-size: 14px;
+    }
+
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .product {
+        padding: 14px;
+    }
+}
+
+/* KARAPET UNIFIED DESIGN END */
+</style>
+<style id="karapet-tabs-style">
+#karapet-tabs {
+    display:flex;
+    gap:9px;
+    padding:12px 5px 18px;
+    overflow-x:auto;
+    scrollbar-width:thin;
+    scrollbar-color:#a96b43 #302219;
+    position:sticky;
+    top:0;
+    z-index:20;
+    background:rgba(43,30,21,.96);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid #795238;
+}
+
+#karapet-tabs .tab-button {
+    flex:0 0 auto;
+    border:1px solid #a77a50;
+    border-radius:30px;
+    padding:11px 19px;
+    background:#493326;
+    color:#f3e5cf;
+    font:600 14px Georgia,serif;
+    cursor:pointer;
+    transition:background .25s, transform .25s, box-shadow .25s;
+}
+
+#karapet-tabs .tab-button:hover {
+    background:#805137;
+    transform:translateY(-2px);
+}
+
+#karapet-tabs .tab-button.active {
+    background:#a95732;
+    border-color:#d3976c;
+    color:#fff8ee;
+    box-shadow:0 4px 14px rgba(0,0,0,.25);
+}
+
+.tab-panel {
+    display:none !important;
+}
+
+.tab-panel.active {
+    display:block !important;
+    animation:karapetPageIn .42s ease both;
+}
+
+@keyframes karapetPageIn {
+    from {
+        opacity:0;
+        transform:translateX(24px);
+    }
+    to {
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+@media(max-width:600px) {
+    #karapet-tabs {
+        margin:0 -10px;
+        padding:10px;
+        gap:7px;
+    }
+
+    #karapet-tabs .tab-button {
+        padding:10px 15px;
+        font-size:13px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    .tab-panel.active {
+        animation:none;
+    }
+}
+
+/* KARAPET TABS START */
+#karapet-tabs {
+    max-width: 1100px;
+    margin: 22px auto;
+    padding: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    background: #30251d;
+    border: 1px solid #79583b;
+    border-radius: 18px;
+}
+.tab-button {
+    border: 1px solid #98704d;
+    border-radius: 12px;
+    padding: 12px 18px;
+    background: #493523;
+    color: #f3dfc5;
+    font: inherit;
+    cursor: pointer;
+    transition: background .25s, transform .25s, box-shadow .25s;
+}
+.tab-button:hover {
+    background: #795237;
+    transform: translateY(-2px);
+}
+.tab-button.active {
+    background: #a5683f;
+    color: #fff8ed;
+    box-shadow: 0 5px 18px #0005;
+}
+.tab-panel {
+    display: none !important;
+}
+.tab-panel.active {
+    display: block !important;
+    animation: karapet-enter .35s ease both;
+}
+@keyframes karapet-enter {
+    from { opacity: 0; transform: translateX(22px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+@media(max-width:600px) {
+    #karapet-tabs { margin: 12px; }
+    .tab-button { flex: 1 1 42%; }
+}
+/* KARAPET TABS END */
+
+/* KARAPET UNIFIED DESIGN START */
+
+:root {
+    --k-bg: #211b16;
+    --k-panel: #30251d;
+    --k-card: #3a2b20;
+    --k-card-hover: #493523;
+    --k-border: #79583b;
+    --k-gold: #d5a779;
+    --k-caramel: #edc18f;
+    --k-text: #f1e4d3;
+    --k-muted: #cbb59c;
+    --k-shadow: 0 12px 35px rgba(0,0,0,.24);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background:
+        radial-gradient(ellipse at top, #493523 0%, transparent 55%),
+        var(--k-bg);
+    color: var(--k-text);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.65;
+}
+
+header {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    padding: 48px 18px 38px;
+    background: linear-gradient(135deg, #795237, #34251b 75%);
+    border-bottom: 2px solid var(--k-gold);
+    box-shadow: var(--k-shadow);
+}
+
+header .logo {
+    display: block;
+    max-width: min(100%, 850px);
+    max-height: 360px;
+    object-fit: contain;
+    margin: 0 auto 15px;
+    border-radius: 12px;
+}
+
+header p {
+    color: #ead0ad;
+    font-size: 18px;
+}
+
+h1, h2, h3 {
+    color: var(--k-gold);
+    line-height: 1.25;
+}
+
+h1 {
+    font-size: clamp(32px, 6vw, 58px);
+}
+
+h2 {
+    text-align: center;
+    margin-top: 0;
+}
+
+main {
+    max-width: 1100px;
+    margin: 28px auto;
+    padding: 0 16px;
+}
+
+.section {
+    background: linear-gradient(145deg, #35291f, #2b211a);
+    border: 1px solid var(--k-border);
+    border-radius: 18px;
+    padding: clamp(18px, 3vw, 30px);
+    margin-bottom: 24px;
+    box-shadow: var(--k-shadow);
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 14px;
+}
+
+.product {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    background: linear-gradient(145deg, #493523, #38291f);
+    border: 1px solid #79583b;
+    border-radius: 13px;
+    transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+
+.product:hover {
+    transform: translateY(-4px);
+    border-color: var(--k-gold);
+    box-shadow: 0 9px 22px #0005;
+}
+
+.price {
+    color: var(--k-caramel);
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.note {
+    color: var(--k-muted);
+    text-align: center;
+}
+
+.delivery {
+    background: linear-gradient(135deg, #60432d, #3c2b20);
+    border: 1px solid var(--k-gold);
+    border-radius: 16px;
+    padding: 24px;
+    text-align: center;
+    line-height: 1.9;
+    box-shadow: var(--k-shadow);
+}
+
+.button,
+button:not(.tab-button) {
+    display: inline-block;
+    padding: 12px 21px;
+    margin: 5px;
+    color: #fff3e3;
+    background: linear-gradient(135deg, #986743, #67442e);
+    border: 1px solid #c09263;
+    border-radius: 11px;
+    text-decoration: none;
+    font: inherit;
+    cursor: pointer;
+    transition: transform .2s, filter .2s, box-shadow .2s;
+}
+
+.button:hover,
+button:not(.tab-button):hover {
+    transform: translateY(-2px);
+    filter: brightness(1.16);
+    box-shadow: 0 7px 18px #0005;
+}
+
+.contact {
+    text-align: center;
+    line-height: 1.9;
+}
+
+.phone {
+    color: var(--k-caramel);
+    font-size: clamp(22px, 4vw, 30px);
+    font-weight: bold;
+}
+
+.address {
+    color: var(--k-text);
+}
+
+footer {
+    margin-top: 35px;
+    padding: 28px 16px;
+    text-align: center;
+    color: var(--k-muted);
+    background: linear-gradient(135deg, #493523, #211b16);
+    border-top: 2px solid var(--k-border);
+}
+
+/* Навигация */
+#karapet-tabs {
+    max-width: 1100px;
+    margin: 24px auto;
+    padding: 13px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    background: #30251d;
+    border: 1px solid var(--k-border);
+    border-radius: 17px;
+    box-shadow: var(--k-shadow);
+}
+
+#karapet-tabs .tab-button {
+    padding: 12px 19px;
+    color: var(--k-text);
+    background: linear-gradient(145deg, #493523, #35271d);
+    border: 1px solid #79583b;
+    border-radius: 11px;
+    font: inherit;
+    cursor: pointer;
+    transition: all .25s ease;
+}
+
+#karapet-tabs .tab-button:hover {
+    transform: translateY(-3px);
+    border-color: var(--k-gold);
+    background: #60432d;
+}
+
+#karapet-tabs .tab-button.active {
+    color: #fff7eb;
+    background: linear-gradient(135deg, #a4774f, #795237);
+    border-color: #e0b687;
+    box-shadow: 0 5px 18px #0005;
+}
+
+.tab-panel {
+    display: none !important;
+}
+
+.tab-panel.active {
+    display: block !important;
+    animation: karapetSlide .35s ease both;
+}
+
+@keyframes karapetSlide {
+    from {
+        opacity: 0;
+        transform: translateX(24px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@media(max-width: 650px) {
+    #karapet-tabs {
+        margin: 14px 10px;
+        gap: 7px;
+    }
+
+    #karapet-tabs .tab-button {
+        flex: 1 1 42%;
+        padding: 11px 8px;
+        font-size: 14px;
+    }
+
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .product {
+        padding: 14px;
+    }
+}
+
+/* KARAPET UNIFIED DESIGN END */
+</style>
+<style id="karapet-final-theme">
+:root {
+    --k-bg: #211a15;
+    --k-panel: #35271e;
+    --k-card: #463225;
+    --k-card-hover: #563d2b;
+    --k-gold: #c99a68;
+    --k-cream: #f3e5d1;
+    --k-muted: #c7ad91;
+    --k-border: #79583d;
+    --k-shadow: 0 12px 30px rgba(0,0,0,.24);
+}
+html { scroll-behavior: smooth; }
+body {
+    background: radial-gradient(ellipse at top, #493523 0%, #211a15 65%) !important;
+    color: var(--k-cream) !important;
+    font-family: Georgia, "Times New Roman", serif !important;
+    line-height: 1.65;
+}
+header {
+    background: linear-gradient(135deg,#795237,#34251b 75%) !important;
+    border-bottom: 2px solid var(--k-gold) !important;
+    box-shadow: var(--k-shadow);
+    padding: 38px 18px !important;
+}
+header h1 { color: #fff0dc !important; }
+header p { color: #e4c6a4 !important; }
+main { max-width: 1120px !important; margin: 24px auto !important; padding: 16px !important; }
+section, .section {
+    background: linear-gradient(145deg,#392a20,#2b2019) !important;
+    border: 1px solid var(--k-border) !important;
+    border-radius: 18px !important;
+    padding: clamp(18px,3vw,30px) !important;
+    margin: 0 0 24px !important;
+    box-shadow: var(--k-shadow);
+}
+h2, h3 { color: #e0b486 !important; }
+.products {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit,minmax(min(100%,260px),1fr)) !important;
+    gap: 14px !important;
+}
+.product {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    gap: 12px !important;
+    padding: 16px !important;
+    background: linear-gradient(145deg,#493523,#38291f) !important;
+    border: 1px solid #79583b !important;
+    border-radius: 14px !important;
+    color: var(--k-cream) !important;
+    box-shadow: 0 5px 14px rgba(0,0,0,.15);
+    transition: transform .22s ease, background .22s ease, border-color .22s ease;
+}
+.product:hover {
+    transform: translateY(-3px);
+    background: var(--k-card-hover) !important;
+    border-color: var(--k-gold) !important;
+}
+.price { color: #f0c58f !important; font-weight: bold !important; }
+.note, .muted { color: var(--k-muted) !important; }
+.delivery {
+    background: linear-gradient(135deg,#59402d,#39291e) !important;
+    border: 1px solid var(--k-gold) !important;
+    border-radius: 16px !important;
+    padding: 22px !important;
+    color: var(--k-cream) !important;
+}
+.button, button {
+    background: linear-gradient(135deg,#b77d4e,#895632) !important;
+    color: #fff6e9 !important;
+    border: 1px solid #d1a174 !important;
+    border-radius: 11px !important;
+    padding: 12px 20px !important;
+    cursor: pointer;
+    transition: transform .2s ease, filter .2s ease, box-shadow .2s ease;
+}
+.button:hover, button:hover {
+    filter: brightness(1.13);
+    transform: translateY(-2px);
+    box-shadow: 0 7px 18px rgba(0,0,0,.22);
+}
+#karapet-tabs {
+    position: relative;
+    z-index: 5;
+    max-width: 1120px !important;
+    margin: 22px auto !important;
+    padding: 13px !important;
+    display: flex !important;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px !important;
+    background: #30231b !important;
+    border: 1px solid var(--k-border) !important;
+    border-radius: 17px !important;
+    box-shadow: var(--k-shadow);
+}
+#karapet-tabs button {
+    background: #493426 !important;
+    border: 1px solid #79583b !important;
+    color: #ead4ba !important;
+    border-radius: 10px !important;
+    padding: 11px 17px !important;
+}
+#karapet-tabs button.active {
+    background: linear-gradient(135deg,#bd8758,#875532) !important;
+    color: white !important;
+    border-color: #e0b486 !important;
+    box-shadow: 0 4px 14px rgba(0,0,0,.2);
+}
+.tab-panel { display: none !important; }
+.tab-panel.active {
+    display: block !important;
+    animation: karapetFade .35s ease both;
+}
+@keyframes karapetFade {
+    from { opacity: 0; transform: translateX(14px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+.contact { color: var(--k-cream) !important; }
+.phone, .address { color: #f0c58f !important; }
+footer {
+    background: #19120e !important;
+    border-top: 1px solid #62452f;
+    color: #c7ad91 !important;
+    padding: 28px 16px !important;
+}
+a { transition: color .2s ease; }
+a:hover { color: #f0c58f; }
+@media(max-width:600px) {
+    main { padding: 10px !important; }
+    #karapet-tabs { margin: 12px 8px !important; gap: 7px !important; }
+    #karapet-tabs button { padding: 9px 11px !important; }
+    .product { padding: 13px !important; }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <img class="logo" src="logo-banner.jpg" alt="Шаурма и шашлык" />
+    <p>Домашний вкус. С душой.</p>
+    <p>Карапет</p>
+</header>
+<nav id="karapet-tabs" aria-label="Категории товаров">
+<button type="button" class="tab-button" data-tab-target="1">Шаурма</button>
+<button type="button" class="tab-button" data-tab-target="2">Шашлык и гриль</button>
+<button type="button" class="tab-button" data-tab-target="3">Люля-кебаб</button>
+<button type="button" class="tab-button" data-tab-target="4">Полуфабрикаты</button>
+<button type="button" class="tab-button" data-tab-target="5">Выпечка и дополнения</button>
+<button type="button" class="tab-button" data-tab-target="6">Соусы · 50 мл</button>
+<button type="button" class="tab-button" data-tab-target="7">Напитки</button>
+<button type="button" class="tab-button" data-tab-target="8">Доставка</button>
+</nav>
+
+<main>
+
+
+<section class="section tab-panel" class="section tab-panel" data-tab-id="1">
+<h2>Ассортимент</h2>
+<p class="note">Свежая продукция и приготовление под заказ</p>
+</section>
+
+<section class="section tab-panel" class="section tab-panel" data-tab-id="2">
+<h2>Шаурма</h2>
+<div class="products">
+<div class="product"><span>Куриная шаурма</span><span class="price">Уточняется</span></div>
+<div class="product"><span>Свиная шаурма</span><span class="price">Уточняется</span></div>
+<div class="product"><span>Шаурма с люля-кебаб</span><span class="price">Уточняется</span></div>
+</div>
+</section>
+
+<section class="section tab-panel" class="section tab-panel" data-tab-id="3">
+<h2>Шашлык и гриль</h2>
+<div class="products">
+<div class="product"><span>Рёбрышки</span><span class="price">1 200 ₽ / кг</span></div>
+<div class="product"><span>Карбонат</span><span class="price">1 200 ₽ / кг</span></div>
+<div class="product"><span>Шейка</span><span class="price">1 800 ₽ / кг</span></div>
+<div class="product"><span>Куриный шашлык</span><span class="price">1 000 ₽ / кг</span></div>
+<div class="product"><span>Бёдра</span><span class="price">1 000 ₽ / кг</span></div>
+<div class="product"><span>Крылышки</span><span class="price">1 000 ₽ / кг</span></div>
+<div class="product"><span>Голень</span><span class="price">1 000 ₽ / кг</span></div>
+<div class="product"><span>Филе</span><span class="price">1 000 ₽ / кг</span></div>
+<div class="product"><span>Курица гриль</span><span class="price">800 ₽ / шт.</span></div>
+</div>
+</section>
+
+<section class="section tab-panel" class="section tab-panel" data-tab-id="4">
+<h2>Люля-кебаб</h2>
+<div class="products">
+<div class="product"><span>Куриный</span><span class="price">300 ₽ / шт.</span></div>
+<div class="product"><span>Говяжий</span><span class="price">350 ₽ / шт.</span></div>
+<div class="product"><span>Баранина</span><span class="price">400 ₽ / шт.</span></div>
+</div>
+</section>
+
+<section class="section tab-panel" class="section tab-panel" data-tab-id="5">
+<h2>Полуфабрикаты</h2>
+<div class="products">
+<div class="product"><span>Пельмени свино-говяжьи</span><span class="price">650 ₽ / кг</span></div>
+<div class="product"><span>Пельмени куриные</span><span class="price">600 ₽ / кг</span></div>
+<div class="product"><span>Пельмени говяжьи</span><span class="price">700 ₽ / кг</span></div>
+<div class="product"><span>Грузинские хинкали</span><span class="price">800 ₽ / кг</span></div>
+<div class="product"><span>Голубцы</span><span class="price">700 ₽ / кг</span></div>
+<div class="product"><span>Долма в виноградных листьях</span><span class="price">800 ₽ / кг</span></div>
+<div class="product"><span>Котлеты</span><span class="price">750 ₽ / кг</span></div>
+<div class="product"><span>Манты</span><span class="price">800 ₽ / кг</span></div>
+</div>
+</section>
+
+<section class="section tab-panel" class="section tab-panel" data-tab-id="6">
+<h2>Выпечка и дополнения</h2>
+<div class="products">
+<div class="product"><span>Пирожки</span><span class="price">Уточняется</span></div>
+<div class="product"><span>Чебуреки</span><span class="price">Уточняется</span></div>
+<div class="product"><span>Лаваш</span><span class="price">50 ₽ / шт.</span></div>
+<div class="product"><span>Салфетки</span><span class="price">Бесплатно</span></div>
+</div>
+</section>
+
+<section class="section tab-panel" class="section tab-panel" data-tab-id="7">
+<h2>Соусы · 50 мл</h2>
+<div class="products">
+<div class="product"><span>Томатный</span><span class="price">100 ₽</span></div>
+<div class="product"><span>Майонезный</span><span class="price">100 ₽</span></div>
+<div class="product"><span>Сырный</span><span class="price">100 ₽</span></div>
+</div>
+</section>
+
+<section class="section tab-panel" class="section tab-panel" data-tab-id="8">
+<h2>Напитки</h2>
+<div class="products">
+<div class="product"><span>Palпи</span><span class="price">Уточняется</span></div>
+<div class="product"><span>BonAqua</span><span class="price">Уточняется</span></div>
+<div class="product"><span>Burn Energy</span><span class="price">130 ₽</span></div>
+<div class="product"><span>Сок «Добрый»</span><span class="price">Уточняется</span></div>
+<div class="product"><span>Чай Rich</span><span class="price">150 ₽</span></div>
+<div class="product"><span>Лимонады</span><span class="price">100 ₽</span></div>
+</div>
+</section>
+
+<section class="section tab-panel" class="section tab-panel" data-tab-id="9">
+<h2>Доставка</h2>
+<div class="delivery">
+<p>Заказ до 4 000 ₽ — доставка 350 ₽</p>
+<p>Заказ от 4 000 ₽ — бесплатно</p>
+<p>Доставка по городу</p>
+<p>Продукция готовится под заказ</p>
+</div>
+</section>
+
+<section class="section tab-panel" class="section tab-panel" data-tab-id="10">
+<h2>Контакты</h2>
+<div class="contact">
+<p style="font-size:25px">Карапет</p>
+<p class="phone">+7 908 027-70-31</p>
+<a class="button" href="tel:+79080277031">Позвонить</a>
+<a class="button" href="https://vk.ru/id310896404" target="_blank" rel="noopener">ВКонтакте</a>
+<p>Адрес:</p>
+<p class="address">мкр. Чкаловский, 46А</p>
+<a class="button" href="https://yandex.ru/maps/-/CXD9zQjX" target="_blank" rel="noopener">Открыть на карте</a>
+</div>
+</section>
+
+</main>
+<footer>© Карапет · Домашний вкус. С душой.</footer>
+
+<script id="karapet-tabs-script">
+(() => {
+    const nav = document.getElementById("karapet-tabs");
+    if (!nav) return;
+
+    const buttons = [...nav.querySelectorAll("[data-tab-target]")];
+    const panels = [...document.querySelectorAll("[data-tab-id]")];
+    if (!buttons.length || !panels.length) return;
+
+    let current = 0;
+
+    function showTab(index) {
+        current = (index + panels.length) % panels.length;
+
+        panels.forEach((panel, i) => {
+            panel.classList.toggle("active", i === current);
+        });
+
+        buttons.forEach((button, i) => {
+            button.classList.toggle("active", i === current);
+            button.setAttribute("aria-selected", String(i === current));
+        });
+
+        window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    buttons.forEach((button, index) => {
+        button.addEventListener("click", () => showTab(index));
+    });
+
+    document.addEventListener("keydown", event => {
+        if (event.key === "ArrowRight") showTab(current + 1);
+        if (event.key === "ArrowLeft") showTab(current - 1);
+    });
+
+    let startX = 0;
+    document.addEventListener("touchstart", event => {
+        startX = event.changedTouches[0].screenX;
+    }, { passive: true });
+
+    document.addEventListener("touchend", event => {
+        const delta = event.changedTouches[0].screenX - startX;
+        if (Math.abs(delta) > 90) showTab(current + (delta < 0 ? 1 : -1));
+    }, { passive: true });
+
+    showTab(0);
+})();
+</script>
+</body>
+</html>
